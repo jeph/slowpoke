@@ -3,13 +3,11 @@ FROM node:26-slim AS builder
 
 WORKDIR /usr/src/slowpoke
 
-# Install pnpm
-RUN npm install -g pnpm@11.11.0
+# Use the same pnpm release as local development and CI.
+COPY package.json ./
+RUN npm install -g "$(node -p 'require("./package.json").packageManager')"
 
-# Copy package files and pnpm workspace config first for better caching.
-# pnpm-workspace.yaml contains the override/build-script policy that must
-# match pnpm-lock.yaml for frozen installs.
-COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
+COPY pnpm-lock.yaml pnpm-workspace.yaml ./
 RUN pnpm install --frozen-lockfile
 
 # Copy source code

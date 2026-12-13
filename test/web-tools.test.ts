@@ -15,7 +15,7 @@ test('loads only the expected Parallel Search MCP tools', async () => {
   let closed = false
   const webTools = await createWebTools({
     client: {
-      async getTools () {
+      async listTools () {
         return [makeTool('web_search'), makeTool('unexpected'), makeTool('web_fetch')]
       },
       async close () { closed = true }
@@ -32,7 +32,7 @@ test('starts without web tools if discovery fails', async () => {
   let closed = false
   const webTools = await createWebTools({
     client: {
-      async getTools () { throw new Error('server unavailable') },
+      async listTools () { throw new Error('server unavailable') },
       async close () { closed = true }
     }
   })
@@ -45,7 +45,7 @@ test('disables web access if either expected tool is missing', async () => {
   let closed = false
   const webTools = await createWebTools({
     client: {
-      async getTools () { return [makeTool('web_search')] },
+      async listTools () { return [makeTool('web_search')] },
       async close () { closed = true }
     }
   })
@@ -59,7 +59,7 @@ test('times out discovery and starts without web tools', async () => {
   const webTools = await createWebTools({
     discoveryTimeoutMs: 5,
     client: {
-      async getTools () { return new Promise(() => {}) },
+      async listTools () { return new Promise(() => {}) },
       async close () { closed = true }
     }
   })

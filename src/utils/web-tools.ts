@@ -1,4 +1,4 @@
-import { MultiServerMCPClient } from '@langchain/mcp-adapters'
+import { MCPAdapter } from '@langchain/mcp-adapters'
 import { StructuredToolInterface } from '@langchain/core/tools'
 import { PARALLEL_SEARCH_MCP_URL } from '../config'
 import { logger } from './logger'
@@ -11,7 +11,7 @@ const WEB_TOOL_OUTPUT_MAX_CHARS = 30_000
 const TRUNCATION_NOTICE = '\n\n[web tool output truncated]'
 
 interface WebToolsClient {
-  getTools(): Promise<StructuredToolInterface[]>;
+  listTools(): Promise<StructuredToolInterface[]>;
   close(): Promise<void>;
 }
 
@@ -26,18 +26,17 @@ export interface CreateWebToolsOptions {
 }
 
 export const createWebTools = async (options: CreateWebToolsOptions = {}): Promise<WebTools> => {
-  const client = options.client ?? new MultiServerMCPClient({
+  const client: WebToolsClient = options.client ?? new MCPAdapter({
     throwOnLoadError: true,
     prefixToolNameWithServerName: false,
-    additionalToolNamePrefix: '',
-    useStandardContentBlocks: false,
     onConnectionError: 'throw',
     afterToolCall: ({ result }) => ({
       result: normalizeWebToolContent(result[0])
     }),
-    mcpServers: {
+    servers: {
       [PARALLEL_SERVER_NAME]: {
         transport: 'http',
+        mode: 'legacy',
         url: PARALLEL_SEARCH_MCP_URL,
         automaticSSEFallback: false,
         defaultToolTimeout: WEB_TOOL_TIMEOUT_MS
@@ -47,7 +46,7 @@ export const createWebTools = async (options: CreateWebToolsOptions = {}): Promi
 
   try {
     const discoveredTools = await withDiscoveryTimeout(
-      client.getTools(),
+      client.listTools(),
       options.discoveryTimeoutMs ?? WEB_TOOL_DISCOVERY_TIMEOUT_MS
     )
     const tools = discoveredTools.filter(tool => EXPECTED_TOOL_NAMES.has(tool.name))
@@ -85,7 +84,7 @@ const createDisabledWebTools = (): WebTools => ({
   close: async () => {}
 })
 
-// The adapter supports tool-call timeouts, but not a timeout for its initial getTools() discovery.
+// The adapter's tool-call timeout does not cover initial discovery.
 const withDiscoveryTimeout = async <T>(promise: Promise<T>, timeoutMs: number): Promise<T> => {
   let timeout: ReturnType<typeof setTimeout> | undefined
   try {
