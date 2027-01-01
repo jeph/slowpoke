@@ -192,16 +192,16 @@ importers:
     dependencies:
       '@langchain/core':
         specifier: ^1.5.4
-        version: 1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2)
+        version: 1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.4)(zod@4.6.7))(ws@8.23.4)
       '@langchain/mcp-adapters':
         specifier: 2.0.3
-        version: 2.0.3(@langchain/core@1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))(@langchain/langgraph@1.7.10(@langchain/core@1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))(zod@4.6.7))
+        version: 2.0.3(@langchain/core@1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.4)(zod@4.6.7))(ws@8.23.4))(@langchain/langgraph@1.7.10(@langchain/core@1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.4)(zod@4.6.7))(ws@8.23.4))(zod@4.6.7))
       '@langchain/openai':
         specifier: 1.8.8
-        version: 1.8.8(@langchain/core@1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))(undici@6.29.2)(ws@8.23.2)
+        version: 1.8.8(@langchain/core@1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.4)(zod@4.6.7))(ws@8.23.4))(undici@6.29.2)(ws@8.23.4)
       '@langchain/textsplitters':
         specifier: ^1.0.2
-        version: 1.0.2(@langchain/core@1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))
+        version: 1.0.2(@langchain/core@1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.4)(zod@4.6.7))(ws@8.23.4))
       discord.js:
         specifier: ^14.28.1
         version: 14.28.1
@@ -210,10 +210,10 @@ importers:
         version: 18.0.10
       langchain:
         specifier: ^1.6.11
-        version: 1.6.11(@langchain/core@1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2)
+        version: 1.6.11(@langchain/core@1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.4)(zod@4.6.7))(ws@8.23.4))(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.4)(zod@4.6.7))(ws@8.23.4)
       openai:
         specifier: 7.74.0
-        version: 7.74.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7)
+        version: 7.74.0(undici@6.29.2)(ws@8.23.4)(zod@4.6.7)
       pino:
         specifier: ^10.4.0
         version: 10.4.0
@@ -1318,8 +1318,8 @@ packages:
   wrappy@1.0.2:
     resolution: {integrity: sha512-l4Sp/DRseor9wL6EvV2+TuQn63dMkPjZ/sp9XkghTEbV9KlPS1xUsZ3u7/IQO4wxtcFB4bgpQPRcR3QCvezPcQ==}
 
-  ws@8.23.2:
-    resolution: {integrity: sha512-k8Zc7HsqpROHbKpQHKLrwhmxCjtQjinQaM0+9KTmMvwl+kKvLKS3DZWvJYcBVcc1bRX0lo9T0zgVwmmclQ9V7g==}
+  ws@8.23.4:
+    resolution: {integrity: sha512-fCvBW950sCPQdxt9hnxMvBNfEuoVX+yoX47AfFV1lrNkH2UVa51ek9M44MbNYqJ8yL6akB3JNdzSYGjeDv3DMw==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -1397,7 +1397,7 @@ snapshots:
       '@vladfrangu/async_event_emitter': 2.4.7
       discord-api-types: 0.38.62
       tslib: 2.9.1
-      ws: 8.23.2
+      ws: 8.23.4
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
@@ -1540,12 +1540,12 @@ snapshots:
 
   '@keyv/serialize@1.1.1': {}
 
-  '@langchain/core@1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2)':
+  '@langchain/core@1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.4)(zod@4.6.7))(ws@8.23.4)':
     dependencies:
       '@cfworker/json-schema': 4.1.8
       '@standard-schema/spec': 1.1.0
       js-tiktoken: 1.0.21
-      langsmith: 0.14.6(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2)
+      langsmith: 0.14.6(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.4)(zod@4.6.7))(ws@8.23.4)
       mustache: 4.2.0
       p-queue: 6.6.2
       zod: 4.6.7
@@ -1557,23 +1557,23 @@ snapshots:
       - openai
       - ws
 
-  '@langchain/langgraph-checkpoint@1.2.3(@langchain/core@1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))':
+  '@langchain/langgraph-checkpoint@1.2.3(@langchain/core@1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.4)(zod@4.6.7))(ws@8.23.4))':
     dependencies:
-      '@langchain/core': 1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2)
+      '@langchain/core': 1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.4)(zod@4.6.7))(ws@8.23.4)
 
-  '@langchain/langgraph-sdk@1.18.0(@langchain/core@1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))':
+  '@langchain/langgraph-sdk@1.18.0(@langchain/core@1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.4)(zod@4.6.7))(ws@8.23.4))':
     dependencies:
-      '@langchain/core': 1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2)
+      '@langchain/core': 1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.4)(zod@4.6.7))(ws@8.23.4)
       '@langchain/protocol': 0.0.21
       '@types/json-schema': 7.0.15
       p-queue: 9.3.5
       p-retry: 7.1.1
 
-  '@langchain/langgraph@1.7.10(@langchain/core@1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))(zod@4.6.7)':
+  '@langchain/langgraph@1.7.10(@langchain/core@1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.4)(zod@4.6.7))(ws@8.23.4))(zod@4.6.7)':
     dependencies:
-      '@langchain/core': 1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2)
-      '@langchain/langgraph-checkpoint': 1.2.3(@langchain/core@1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))
-      '@langchain/langgraph-sdk': 1.18.0(@langchain/core@1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))
+      '@langchain/core': 1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.4)(zod@4.6.7))(ws@8.23.4)
+      '@langchain/langgraph-checkpoint': 1.2.3(@langchain/core@1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.4)(zod@4.6.7))(ws@8.23.4))
+      '@langchain/langgraph-sdk': 1.18.0(@langchain/core@1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.4)(zod@4.6.7))(ws@8.23.4))
       '@langchain/protocol': 0.0.21
       '@standard-schema/spec': 1.1.0
       zod: 4.6.7
@@ -1581,19 +1581,19 @@ snapshots:
       - react
       - react-dom
 
-  '@langchain/mcp-adapters@2.0.3(@langchain/core@1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))(@langchain/langgraph@1.7.10(@langchain/core@1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))(zod@4.6.7))':
+  '@langchain/mcp-adapters@2.0.3(@langchain/core@1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.4)(zod@4.6.7))(ws@8.23.4))(@langchain/langgraph@1.7.10(@langchain/core@1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.4)(zod@4.6.7))(ws@8.23.4))(zod@4.6.7))':
     dependencies:
-      '@langchain/core': 1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2)
-      '@langchain/langgraph': 1.7.10(@langchain/core@1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))(zod@4.6.7)
+      '@langchain/core': 1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.4)(zod@4.6.7))(ws@8.23.4)
+      '@langchain/langgraph': 1.7.10(@langchain/core@1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.4)(zod@4.6.7))(ws@8.23.4))(zod@4.6.7)
       '@modelcontextprotocol/client': 2.5.0
       '@modelcontextprotocol/core': 2.5.0
       zod: 4.6.7
 
-  '@langchain/openai@1.8.8(@langchain/core@1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))(undici@6.29.2)(ws@8.23.2)':
+  '@langchain/openai@1.8.8(@langchain/core@1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.4)(zod@4.6.7))(ws@8.23.4))(undici@6.29.2)(ws@8.23.4)':
     dependencies:
-      '@langchain/core': 1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2)
+      '@langchain/core': 1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.4)(zod@4.6.7))(ws@8.23.4)
       js-tiktoken: 1.0.21
-      openai: 7.74.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7)
+      openai: 7.74.0(undici@6.29.2)(ws@8.23.4)(zod@4.6.7)
       zod: 4.6.7
     transitivePeerDependencies:
       - '@aws-sdk/credential-provider-node'
@@ -1605,9 +1605,9 @@ snapshots:
 
   '@langchain/protocol@0.0.21': {}
 
-  '@langchain/textsplitters@1.0.2(@langchain/core@1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))':
+  '@langchain/textsplitters@1.0.2(@langchain/core@1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.4)(zod@4.6.7))(ws@8.23.4))':
     dependencies:
-      '@langchain/core': 1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2)
+      '@langchain/core': 1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.4)(zod@4.6.7))(ws@8.23.4)
       js-tiktoken: 1.0.21
 
   '@modelcontextprotocol/client@2.5.0':
@@ -2064,12 +2064,12 @@ snapshots:
     dependencies:
       '@keyv/serialize': 1.1.1
 
-  langchain@1.6.11(@langchain/core@1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2):
+  langchain@1.6.11(@langchain/core@1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.4)(zod@4.6.7))(ws@8.23.4))(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.4)(zod@4.6.7))(ws@8.23.4):
     dependencies:
-      '@langchain/core': 1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2)
-      '@langchain/langgraph': 1.7.10(@langchain/core@1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))(zod@4.6.7)
-      '@langchain/langgraph-checkpoint': 1.2.3(@langchain/core@1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2))
-      langsmith: 0.14.6(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2)
+      '@langchain/core': 1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.4)(zod@4.6.7))(ws@8.23.4)
+      '@langchain/langgraph': 1.7.10(@langchain/core@1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.4)(zod@4.6.7))(ws@8.23.4))(zod@4.6.7)
+      '@langchain/langgraph-checkpoint': 1.2.3(@langchain/core@1.5.4(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.4)(zod@4.6.7))(ws@8.23.4))
+      langsmith: 0.14.6(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.4)(zod@4.6.7))(ws@8.23.4)
       zod: 4.6.7
     transitivePeerDependencies:
       - '@modelcontextprotocol/sdk'
@@ -2081,13 +2081,13 @@ snapshots:
       - react-dom
       - ws
 
-  langsmith@0.14.6(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7))(ws@8.23.2):
+  langsmith@0.14.6(@opentelemetry/api@1.9.1)(openai@7.74.0(undici@6.29.2)(ws@8.23.4)(zod@4.6.7))(ws@8.23.4):
     dependencies:
       p-queue: 6.6.2
     optionalDependencies:
       '@opentelemetry/api': 1.9.1
-      openai: 7.74.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7)
-      ws: 8.23.2
+      openai: 7.74.0(undici@6.29.2)(ws@8.23.4)(zod@4.6.7)
+      ws: 8.23.4
 
   levn@0.4.1:
     dependencies:
@@ -2123,10 +2123,10 @@ snapshots:
     dependencies:
       wrappy: 1.0.2
 
-  openai@7.74.0(undici@6.29.2)(ws@8.23.2)(zod@4.6.7):
+  openai@7.74.0(undici@6.29.2)(ws@8.23.4)(zod@4.6.7):
     optionalDependencies:
       undici: 6.29.2
-      ws: 8.23.2
+      ws: 8.23.4
       zod: 4.6.7
 
   optionator@0.9.4:
@@ -2335,7 +2335,7 @@ snapshots:
 
   wrappy@1.0.2: {}
 
-  ws@8.23.2: {}
+  ws@8.23.4: {}
 
   yocto-queue@0.1.0: {}
 
